@@ -1,0 +1,5 @@
+title=Enforce Script Security Analysis
+description=Technical whitepaper on code obfuscation vulnerabilities in Arma Reforger's modding ecosystem. Covers decompilation risks, bytecode analysis, and protection strategies.
+tag=whitepaper
+repo=GRP-Framework/GRP-Obfuscator
+path=README.md
